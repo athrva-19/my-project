@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NewBreak Church Blog</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      background-color: #fff;
+      color: #222;
+    }
+    /* Navbar brand style */
+    .navbar-brand {
+      font-weight: 700;
+      font-size: 1.5rem;
+      letter-spacing: 1.5px;
+      color: #000;
+    }
+    .navbar-brand span {
+      font-weight: 300;
+      color: #666;
+      letter-spacing: normal;
+    }
+    /* Navbar toggler black */
+    .navbar-dark .navbar-toggler-icon {
+      background-image: url("data:image/svg+xml;charset=utf8,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba(0,0,0,0.8)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+    }
+
+    /* Main button style */
+    .btn-main {
+      background-color: #111;
+      color: white;
+      border-radius: 50px;
+      padding: 10px 40px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      transition: background-color 0.3s ease;
+    }
+    .btn-main:hover {
+      background-color: #333;
+    }
+
+    /* Section header underline */
+    .section-header {
+      font-weight: 700;
+      font-size: 1.1rem;
+      letter-spacing: 1.2px;
+      color: #555;
+      border-bottom: 3px solid #000;
+      display: inline-block;
+      padding-bottom: 0.25rem;
+      margin-bottom: 1rem;
+      text-transform: uppercase;
+    }
+
+    /* Blog post card specifics */
+    .blog-card img {
+      object-fit: cover;
+      height: 300px;
+      width: 100%;
+      border-radius: 0.375rem;
+    }
+    .blog-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-top: 1rem;
+      color: #111;
+    }
+    .blog-description {
+      margin: 0.4rem 0 1rem 0;
+      font-weight: 400;
+      font-size: 0.95rem;
+      color: #444;
+    }
+    .blog-links a {
+      font-size: 0.85rem;
+      color: #5a2a83;
+      font-weight: 600;
+      text-decoration: none;
+      margin-right: 1rem;
+    }
+    .blog-links a:hover {
+      text-decoration: underline;
+    }
+
+    /* Pagination styling */
+    .pagination {
+      justify-content: center;
+      margin-top: 2rem;
+      margin-bottom: 3rem;
+    }
+    .pagination .page-link {
+      color: #5a2a83;
+      font-weight: 600;
+    }
+    .pagination .page-link:hover {
+      background-color: #5a2a83;
+      color: white;
+    }
+
+    /* Newsletter subscription section */
+    .subscribe-section {
+      background-color: #f9f9f9;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+    .subscribe-section p {
+      font-size: 1rem;
+      font-weight: 400;
+      color: #555;
+      max-width: 600px;
+      margin: 0 auto 1.5rem auto;
+    }
+    .subscribe-input {
+      max-width: 400px;
+      margin: auto;
+    }
+    .subscribe-input input[type="email"],
+    .subscribe-input input[type="text"] {
+      border-radius: 50px;
+      border: 1px solid #ccc;
+      padding: 0.7rem 1.2rem;
+      font-size: 1rem;
+      margin-bottom: 0.75rem;
+      width: 100%;
+    }
+    .btn-subscribe {
+      background-color: #111;
+      color: white;
+      border-radius: 50px;
+      padding: 10px 40px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      border: none;
+      width: 100%;
+    }
+    .btn-subscribe:hover {
+      background-color: #333;
+    }
+
+    /* Footer styles */
+    footer {
+      background-color: #111;
+      color: #ccc;
+      padding: 2rem 1rem;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+    footer a {
+      color: #777;
+      margin: 0 0.75rem;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 1.2rem;
+    }
+    footer a:hover {
+      color: #fff;
+    }
+    footer .footer-text {
+      margin-top: 1rem;
+      font-size: 0.78rem;
+      color: #444;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 575.98px) {
+      .blog-card img {
+        height: 220px;
+      }
+      .btn-main, .btn-subscribe {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom">
+    <div class="container py-2">
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <span class="me-2 border border-2 border-dark rounded px-2 py-1" style="font-weight:700;">NB</span><span>NEWBREAKCHURCH</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu"
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-center" id="navMenu">
+        <ul class="navbar-nav mb-2 mb-lg-0 gap-3">
+          <li class="nav-item">
+            <a class="nav-link btn-main px-4" href="#">All Our Posts</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Blog Header Section -->
+  <section class="container mt-4">
+    <div class="mb-3">
+      <h2 class="section-header">Read Our Blog</h2>
+      <small class="text-muted">WEEKLY ARTICLES WITH INSIGHT INTO THE WEEKEND'S MESSAGE</small>
+    </div>
+    <p class="mb-5" style="max-width:700px;">
+      Our blog helps you stay connected with weekly insight and stories to encourage your journey with God.
+    </p>
+  </section>
+
+  <!-- Blog Posts -->
+  <section class="container">
+
+    <!-- Single Blog Post Template Start. Repeat for each post -->
+    <div class="blog-card mb-5">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/4354eb08-c55f-4fb7-b747-d8cde84bf6a3.png" alt="A man standing on a wooden dock overlooking a serene lake framed by tall mountains under a cloudy sky" onerror="this.style.display='none'"/>
+      <h3 class="blog-title">How to Access God’s Strength</h3>
+      <p class="blog-description">Discover reliable biblical ways to tap into God’s strength during challenging times.</p>
+      <div class="blog-links">
+        <a href="#">Read</a>
+        <a href="#">View on YouTube</a>
+      </div>
+    </div>
+
+    <div class="blog-card mb-5">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/37e01b58-76b9-4941-b906-676009765757.png" alt="Young man sitting on grass in a park attentively reading a Bible with green trees around" onerror="this.style.display='none'"/>
+      <h3 class="blog-title">Meditation Is the Key to Flourishing Life</h3>
+      <p class="blog-description">Unlock the power of meditation to deepen your spiritual walk and well-being.</p>
+      <div class="blog-links">
+        <a href="#">Read</a>
+        <a href="#">View on YouTube</a>
+      </div>
+    </div>
+
+    <div class="blog-card mb-5">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ee389ec3-5455-4711-86c7-3e944649b410.png" alt="Worship leader passionately singing on stage illuminated by blue lighting during church service" onerror="this.style.display='none'"/>
+      <h3 class="blog-title">Worship is Essential in the Church and Optional</h3>
+      <p class="blog-description">Exploring the role of worship and its impact on the community of believers.</p>
+      <div class="blog-links">
+        <a href="#">Read</a>
+        <a href="#">View on YouTube</a>
+      </div>
+    </div>
+
+    <div class="blog-card mb-5">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/30debfb6-a31b-473c-94ca-552871e4e2c6.png" alt="Two men engaged in deep conversation outside with natural daylight and soft focused background" onerror="this.style.display='none'"/>
+      <h3 class="blog-title">Modeling Christian Habits in Real Life</h3>
+      <p class="blog-description">How to live out your faith with authenticity and intentionality every day.</p>
+      <div class="blog-links">
+        <a href="#">Read</a>
+        <a href="#">View on YouTube</a>
+      </div>
+    </div>
+
+    <div class="blog-card mb-5">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/3e771d39-3acf-42dd-9576-d52748697411.png" alt="Exterior of a historic government building with large white columns under clear skies" onerror="this.style.display='none'"/>
+      <h3 class="blog-title">Biblical Principles in Government</h3>
+      <p class="blog-description">Insight into how scripture informs principles of governance and leadership.</p>
+      <div class="blog-links">
+        <a href="#">Read</a>
+        <a href="#">View on YouTube</a>
+      </div>
+    </div>
+
+    <div class="blog-card mb-5">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/8762a4fe-47e9-437e-8cbf-128322cabb54.png" alt="Man standing contemplatively on a beach during sunset with a vast sky and ocean horizon" onerror="this.style.display='none'"/>
+      <h3 class="blog-title">When Does the Church’s Role End? (Or Start)?</h3>
+      <p class="blog-description">Thoughts about the church’s mission and the timing of its impact in society.</p>
+      <div class="blog-links">
+        <a href="#">Read</a>
+        <a href="#">View on YouTube</a>
+      </div>
+    </div>
+
+    <div class="blog-card mb-5">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/1a015824-b40b-4430-aedb-f6f440374ff2.png" alt="Woodworking tools neatly arranged on a wall mounted rack in a well-lit workshop" onerror="this.style.display='none'"/>
+      <h3 class="blog-title">You Are Under Construction</h3>
+      <p class="blog-description">A metaphorical look at spiritual growth and personal development through faith.</p>
+      <div class="blog-links">
+        <a href="#">Read</a>
+        <a href="#">View on YouTube</a>
+      </div>
+    </div>
+
+    <div class="blog-card mb-5">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/e3df147d-6e6e-4c62-b54e-7dd235a81210.png" alt="Man sitting on the sidewalk in a busy urban street wearing a trendy hat and jacket" onerror="this.style.display='none'"/>
+      <h3 class="blog-title">Jesus at the Corner</h3>
+      <p class="blog-description">Reflecting on encountering Jesus in the everyday places and moments of life.</p>
+      <div class="blog-links">
+        <a href="#">Read</a>
+        <a href="#">View on YouTube</a>
+      </div>
+    </div>
+
+    <div class="blog-card mb-5">
+      <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d09776d8-0754-48b7-8987-426de532be1a.png" alt="A serene park scene with large trees, grassy lawn, and sunlight streaming through palm trees" onerror="this.style.display='none'"/>
+      <h3 class="blog-title">Let's Grow</h3>
+      <p class="blog-description">Encouraging growth in faith and community connectedness through Christ.</p>
+      <div class="blog-links">
+        <a href="#">Read</a>
+        <a href="#">View on YouTube</a>
+      </div>
+    </div>
+
+    <!-- Pagination -->
+    <nav aria-label="Page navigation example">
+      <ul class="pagination">
+        <li class="page-item disabled"><a class="page-link" href="#" tabindex="-1" aria-disabled="true">Previous</a></li>
+        <li class="page-item"><a class="page-link" href="#">1</a></li>
+        <li class="page-item active" aria-current="page"><a class="page-link" href="#">2</a></li>
+        <li class="page-item"><a class="page-link" href="#">3</a></li>
+        <li class="page-item"><a class="page-link" href="#">Next</a></li>
+      </ul>
+    </nav>
+  </section>
+
+  <!-- Newsletter Signup Section -->
+  <section class="subscribe-section">
+    <div class="container">
+      <p>
+        Never miss a weekly article or Church update. Join the NewBreak Church newsletter for weekly encouragement, news, and upcoming events delivered conveniently to your inbox.
+      </p>
+      <form class="subscribe-input d-flex flex-column flex-md-row justify-content-center gap-3" onsubmit="event.preventDefault(); alert('Thank you for subscribing!');">
+        <input type="text" aria-label="Name" name="name" placeholder="Name" required />
+        <input type="email" aria-label="Email address" name="email" placeholder="Email Address" required />
+        <button type="submit" class="btn-subscribe">Subscribe to News</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+      <div class="footer-text small mb-3 mb-md-0">© 2024 NewBreak Church. All Rights Reserved.</div>
+      <div>
+        <a href="#" aria-label="Facebook" title="Facebook" target="_blank" rel="noopener noreferrer">F</a>
+        <a href="#" aria-label="Twitter" title="Twitter" target="_blank" rel="noopener noreferrer">T</a>
+        <a href="#" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener noreferrer">I</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
